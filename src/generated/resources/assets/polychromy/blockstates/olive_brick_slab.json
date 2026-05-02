@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "polychromy:block/olive_brick_slab"
+    },
+    "type=double": {
+      "model": "polychromy:block/olive_bricks"
+    },
+    "type=top": {
+      "model": "polychromy:block/olive_brick_slab_top"
+    }
+  }
+}

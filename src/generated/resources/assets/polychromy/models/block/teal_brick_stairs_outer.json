@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "polychromy:block/teal_bricks",
+    "side": "polychromy:block/teal_bricks",
+    "top": "polychromy:block/teal_bricks"
+  }
+}

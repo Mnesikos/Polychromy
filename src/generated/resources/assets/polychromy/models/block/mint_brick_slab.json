@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "polychromy:block/mint_bricks",
+    "side": "polychromy:block/mint_bricks",
+    "top": "polychromy:block/mint_bricks"
+  }
+}

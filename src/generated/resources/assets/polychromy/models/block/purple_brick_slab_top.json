@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "polychromy:block/purple_bricks",
+    "side": "polychromy:block/purple_bricks",
+    "top": "polychromy:block/purple_bricks"
+  }
+}

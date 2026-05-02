@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "polychromy:block/gray_bricks",
+    "side": "polychromy:block/gray_bricks",
+    "top": "polychromy:block/gray_bricks"
+  }
+}

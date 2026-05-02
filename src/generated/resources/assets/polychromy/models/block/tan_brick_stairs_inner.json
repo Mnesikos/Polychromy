@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "polychromy:block/tan_bricks",
+    "side": "polychromy:block/tan_bricks",
+    "top": "polychromy:block/tan_bricks"
+  }
+}

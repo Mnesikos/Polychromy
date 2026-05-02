@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "polychromy:block/forest_bricks",
+    "side": "polychromy:block/forest_bricks",
+    "top": "polychromy:block/forest_bricks"
+  }
+}

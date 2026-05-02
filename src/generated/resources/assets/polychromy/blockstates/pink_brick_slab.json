@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "polychromy:block/pink_brick_slab"
+    },
+    "type=double": {
+      "model": "polychromy:block/pink_bricks"
+    },
+    "type=top": {
+      "model": "polychromy:block/pink_brick_slab_top"
+    }
+  }
+}

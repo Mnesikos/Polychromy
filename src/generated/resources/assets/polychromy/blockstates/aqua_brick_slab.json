@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "polychromy:block/aqua_brick_slab"
+    },
+    "type=double": {
+      "model": "polychromy:block/aqua_bricks"
+    },
+    "type=top": {
+      "model": "polychromy:block/aqua_brick_slab_top"
+    }
+  }
+}

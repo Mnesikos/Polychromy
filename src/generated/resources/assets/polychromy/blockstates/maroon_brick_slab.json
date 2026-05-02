@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "polychromy:block/maroon_brick_slab"
+    },
+    "type=double": {
+      "model": "polychromy:block/maroon_bricks"
+    },
+    "type=top": {
+      "model": "polychromy:block/maroon_brick_slab_top"
+    }
+  }
+}
