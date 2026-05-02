@@ -109,6 +109,6 @@ public class Polychromy {
 //        dataGenerator.addProvider(event.includeServer(), new PolychromyTags.PolychromyItemTags(packOutput, event.getLookupProvider(), blockTagsProvider, existingFileHelper));
         dataGenerator.addProvider(event.includeServer(), new LootTableProvider(packOutput, Collections.emptySet(),
                 List.of(new LootTableProvider.SubProviderEntry(PolychromyLootTables::new, LootContextParamSets.BLOCK))));
-//        dataGenerator.addProvider(event.includeServer(), new PolychromyRecipes(packOutput));
+        dataGenerator.addProvider(event.includeServer(), new PolychromyRecipes(packOutput));
     }
 }
