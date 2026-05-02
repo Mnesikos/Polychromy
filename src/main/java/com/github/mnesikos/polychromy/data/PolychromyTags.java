@@ -26,15 +26,15 @@ public class PolychromyTags {
             tag(BlockTags.WALLS).add(PolychromyBlocks.TERRACOTTA_BRICK_WALL.get());
             for (DyeColor dyeColor : DyeColor.values()) {
                 tag(BlockTags.MINEABLE_WITH_PICKAXE)
-                        .add(PolychromyBlocks.DYED_TERRACOTTA_BRICKS.get(dyeColor.getName()).get())
-                        .add(PolychromyBlocks.DYED_TERRACOTTA_BRICK_STAIRS.get(dyeColor.getName()).get())
-                        .add(PolychromyBlocks.DYED_TERRACOTTA_BRICK_SLAB.get(dyeColor.getName()).get());
+                        .add(PolychromyBlocks.DYED_TERRACOTTA_BRICKS.get(dyeColor).get())
+                        .add(PolychromyBlocks.DYED_TERRACOTTA_BRICK_STAIRS.get(dyeColor).get())
+                        .add(PolychromyBlocks.DYED_TERRACOTTA_BRICK_SLAB.get(dyeColor).get());
                 tag(BlockTags.STAIRS)
-                        .add(PolychromyBlocks.DYED_TERRACOTTA_BRICK_STAIRS.get(dyeColor.getName()).get());
+                        .add(PolychromyBlocks.DYED_TERRACOTTA_BRICK_STAIRS.get(dyeColor).get());
                 tag(BlockTags.SLABS)
-                        .add(PolychromyBlocks.DYED_TERRACOTTA_BRICK_SLAB.get(dyeColor.getName()).get());
+                        .add(PolychromyBlocks.DYED_TERRACOTTA_BRICK_SLAB.get(dyeColor).get());
                 tag(BlockTags.WALLS)
-                        .add(PolychromyBlocks.DYED_TERRACOTTA_BRICK_WALL.get(dyeColor.getName()).get());
+                        .add(PolychromyBlocks.DYED_TERRACOTTA_BRICK_WALL.get(dyeColor).get());
             }
         }
     }

@@ -16,7 +16,6 @@ import net.minecraftforge.data.event.GatherDataEvent;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.fml.ModList;
 import net.minecraftforge.fml.common.Mod;
-import net.minecraftforge.fml.config.ModConfig;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.RegistryObject;
@@ -32,7 +31,7 @@ public class Polychromy {
     public static final DeferredRegister<CreativeModeTab> CREATIVE_MODE_TABS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, MOD_ID);
     public static final RegistryObject<CreativeModeTab> POLYCHROMY_TAB = CREATIVE_MODE_TABS.register("polychromy_tab", () -> CreativeModeTab.builder()
             .title(Component.translatable("itemGroup." + MOD_ID))
-            .icon(() -> PolychromyBlocks.DYED_TERRACOTTA_BRICKS.get(DyeColor.LIME.getName()).get().asItem().getDefaultInstance())
+            .icon(() -> PolychromyBlocks.DYED_TERRACOTTA_BRICKS.get(DyeColor.LIME).get().asItem().getDefaultInstance())
             .displayItems((parameters, output) -> PolychromyBlocks.ITEM_REGISTRAR.getEntries().forEach(item -> output.accept(item.get())))
             .build());
 
@@ -93,8 +92,6 @@ public class Polychromy {
         PolychromyBlocks.REGISTRAR.register(modEventBus);
         PolychromyBlocks.ITEM_REGISTRAR.register(modEventBus);
         CREATIVE_MODE_TABS.register(modEventBus);
-
-        context.registerConfig(ModConfig.Type.COMMON, Config.SPEC);
     }
 
     private void gatherData(final GatherDataEvent event) {

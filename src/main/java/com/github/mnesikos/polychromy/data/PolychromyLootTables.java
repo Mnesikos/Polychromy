@@ -18,10 +18,10 @@ public class PolychromyLootTables extends VanillaBlockLoot {
         dropSelf(PolychromyBlocks.TERRACOTTA_BRICK_SLAB.get());
         dropSelf(PolychromyBlocks.TERRACOTTA_BRICK_WALL.get());
         for (DyeColor dyeColor : DyeColor.values()) {
-            dropSelf(PolychromyBlocks.DYED_TERRACOTTA_BRICKS.get(dyeColor.getName()).get());
-            dropSelf(PolychromyBlocks.DYED_TERRACOTTA_BRICK_STAIRS.get(dyeColor.getName()).get());
-            add(PolychromyBlocks.DYED_TERRACOTTA_BRICK_SLAB.get(dyeColor.getName()).get(), this::createSlabItemTable);
-            dropSelf(PolychromyBlocks.DYED_TERRACOTTA_BRICK_WALL.get(dyeColor.getName()).get());
+            dropSelf(PolychromyBlocks.DYED_TERRACOTTA_BRICKS.get(dyeColor).get());
+            dropSelf(PolychromyBlocks.DYED_TERRACOTTA_BRICK_STAIRS.get(dyeColor).get());
+            add(PolychromyBlocks.DYED_TERRACOTTA_BRICK_SLAB.get(dyeColor).get(), this::createSlabItemTable);
+            dropSelf(PolychromyBlocks.DYED_TERRACOTTA_BRICK_WALL.get(dyeColor).get());
         }
     }
 

@@ -22,10 +22,10 @@ public class PolychromyBlockStates extends BlockStateProvider {
         wallBlock(PolychromyBlocks.TERRACOTTA_BRICK_WALL.get(), terracottaBricksLoc);
         for (DyeColor dyeColor : DyeColor.values()) {
             ResourceLocation bricksLoc = modLoc("block/" + dyeColor.getName() + "_bricks");
-            simpleBlock(PolychromyBlocks.DYED_TERRACOTTA_BRICKS.get(dyeColor.getName()).get());
-            stairsBlock(PolychromyBlocks.DYED_TERRACOTTA_BRICK_STAIRS.get(dyeColor.getName()).get(), bricksLoc);
-            slabBlock(PolychromyBlocks.DYED_TERRACOTTA_BRICK_SLAB.get(dyeColor.getName()).get(), bricksLoc, bricksLoc);
-            wallBlock(PolychromyBlocks.DYED_TERRACOTTA_BRICK_WALL.get(dyeColor.getName()).get(), bricksLoc);
+            simpleBlock(PolychromyBlocks.DYED_TERRACOTTA_BRICKS.get(dyeColor).get());
+            stairsBlock(PolychromyBlocks.DYED_TERRACOTTA_BRICK_STAIRS.get(dyeColor).get(), bricksLoc);
+            slabBlock(PolychromyBlocks.DYED_TERRACOTTA_BRICK_SLAB.get(dyeColor).get(), bricksLoc, bricksLoc);
+            wallBlock(PolychromyBlocks.DYED_TERRACOTTA_BRICK_WALL.get(dyeColor).get(), bricksLoc);
         }
     }
 }

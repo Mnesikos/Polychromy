@@ -45,10 +45,10 @@ public class PolychromyLang extends LanguageProvider {
         for (DyeColor dyeColor : DyeColor.values()) {
             String colorName = Component.translatable("color.minecraft." + dyeColor.getName()).getString();
             if (dyeDepotLoc.containsKey(colorName)) colorName = dyeDepotLoc.get(colorName);
-            add(PolychromyBlocks.DYED_TERRACOTTA_BRICKS.get(dyeColor.getName()).get(), colorName + " Bricks");
-            add(PolychromyBlocks.DYED_TERRACOTTA_BRICK_STAIRS.get(dyeColor.getName()).get(), colorName + " Brick Stairs");
-            add(PolychromyBlocks.DYED_TERRACOTTA_BRICK_SLAB.get(dyeColor.getName()).get(), colorName + " Brick Slab");
-            add(PolychromyBlocks.DYED_TERRACOTTA_BRICK_WALL.get(dyeColor.getName()).get(), colorName + " Brick Wall");
+            add(PolychromyBlocks.DYED_TERRACOTTA_BRICKS.get(dyeColor).get(), colorName + " Bricks");
+            add(PolychromyBlocks.DYED_TERRACOTTA_BRICK_STAIRS.get(dyeColor).get(), colorName + " Brick Stairs");
+            add(PolychromyBlocks.DYED_TERRACOTTA_BRICK_SLAB.get(dyeColor).get(), colorName + " Brick Slab");
+            add(PolychromyBlocks.DYED_TERRACOTTA_BRICK_WALL.get(dyeColor).get(), colorName + " Brick Wall");
         }
     }
 }
